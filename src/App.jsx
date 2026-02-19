@@ -11,8 +11,8 @@ function App() {
   let [record, setRecord] = useState([]);
 
   useEffect(() => {
-    axios.get("https://bookmarkapi-110o.onrender.com/sites").then((res) => {
-      // console.log(res);
+    axios.get("https://bookmarkapi-110o.onrender.com/sites")
+    .then((res) => {
       if (res.data.length > 0) {
       setColumn(Object.keys(res.data[0]));
       setRecord(res.data);
